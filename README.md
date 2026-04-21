@@ -26,7 +26,11 @@ conda activate positioning
 
 -yolo11
 
-
+### d.依赖说明 (Dependencies)
+本项目依赖于 OpenPose，请从官网配置相关环境：
+推荐版本：openpose-1.7.0
+下载链接：[https://github.com/CMU-Perceptual-Computing-Lab/openpose/releases]
+，解压得到openpose文件夹
 
 ## 2.OpenPose 使用方法
 
